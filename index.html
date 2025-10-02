@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Gurumani Turaka | Personal Portfolio</title>
+
+  <!-- SEO -->
+  <meta name="description" content="Portfolio of Gurumani Turaka, a web developer from Guntur, India.">
+
+  <!-- Tailwind -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="antialiased">
+
+  <!-- Header -->
+  <header id="header" class="bg-gray-900/80 backdrop-blur-sm fixed top-0 left-0 right-0 z-50 transition-all duration-300 shadow-lg">
+    <div class="container mx-auto px-6 py-4 flex justify-between items-center">
+      <a href="#" class="text-2xl font-bold text-white tracking-wider">
+        <span class="text-indigo-500">&lt;</span>GurumaniT<span class="text-indigo-500">/&gt;</span>
+      </a>
+
+      <!-- Desktop Nav -->
+      <nav class="hidden md:flex space-x-8">
+        <a href="#about" class="nav-link text-lg font-medium text-gray-300 hover:text-indigo-400">About</a>
+        <a href="#skills" class="nav-link text-lg font-medium text-gray-300 hover:text-indigo-400">Skills</a>
+        <a href="#projects" class="nav-link text-lg font-medium text-gray-300 hover:text-indigo-400">Projects</a>
+        <a href="#contact" class="nav-link text-lg font-medium text-gray-300 hover:text-indigo-400">Contact</a>
+      </nav>
+
+      <!-- Mobile Button -->
+      <button id="mobile-menu-button" aria-expanded="false" aria-controls="mobile-menu" class="md:hidden text-gray-300 focus:outline-none">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path>
+        </svg>
+      </button>
+    </div>
+
+    <!-- Mobile Nav -->
+    <div id="mobile-menu" class="hidden md:hidden px-6 pt-2 pb-4 space-y-2">
+      <a href="#about" class="block nav-link text-lg font-medium text-gray-300 hover:text-indigo-400">About</a>
+      <a href="#skills" class="block nav-link text-lg font-medium text-gray-300 hover:text-indigo-400">Skills</a>
+      <a href="#projects" class="block nav-link text-lg font-medium text-gray-300 hover:text-indigo-400">Projects</a>
+      <a href="#contact" class="block nav-link text-lg font-medium text-gray-300 hover:text-indigo-400">Contact</a>
+    </div>
+  </header>
+
+  <main class="pt-24">
+    <!-- Hero -->
+    <section id="hero" class="min-h-screen flex items-center bg-gray-900">
+      <div class="container mx-auto px-6 text-center md:text-left flex flex-col md:flex-row items-center md:space-x-10">
+        
+        <!-- Left side: Text -->
+        <div class="flex-1">
+          <h1 class="text-4xl md:text-6xl lg:text-7xl font-extrabold text-white leading-tight">
+            Hi, I'm Gurumani Turaka.
+          </h1>
+          <p class="mt-6 text-lg md:text-xl text-gray-300 max-w-3xl">
+            I'm a passionate developer based in Guntur, India...
+          </p>
+        </div>
+
+        <!-- Right side: Photo -->
+        <div class="flex-1 mt-10 md:mt-0 flex justify-center">
+          <img src="Screenshots/Screenshot(1).png" alt="Gurumani Turaka" 
+               class="w-64 h-64 rounded-full object-cover shadow-2xl border-4 border-indigo-500">
+        </div>
+
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="py-20 bg-gray-800 text-white">
+      <div class="container mx-auto flex flex-col md:flex-row items-center md:space-x-10">
+        
+        <!-- Left: Photo -->
+        <div class="flex-1 flex justify-center mb-10 md:mb-0">
+          <img src="Screenshots/Screenshot(1).png" alt="Gurumani Turaka" 
+               class="w-64 h-64 rounded-full object-cover shadow-2xl border-4 border-indigo-500">
+        </div>
+
+        <!-- Right: Text -->
+        <div class="flex-1">
+          <h2 class="text-3xl font-bold mb-6">About Me</h2>
+          <p class="text-gray-300 leading-relaxed">
+            I’m a Computer Science student passionate about building web apps...
+          </p>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="py-20 bg-gray-800 fade-in">
+      <div class="container mx-auto px-6">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-12">My Tech Stack</h2>
+        <div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-4 gap-8 text-center">
+          <div class="skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/html5/html5-original.svg" class="h-16 w-16 mb-2"/>
+            <p class="font-semibold">HTML5</p>
+          </div>
+          <div class="skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/css3/css3-original.svg" class="h-16 w-16 mb-2"/>
+            <p class="font-semibold">CSS3</p>
+          </div>
+          <div class="skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" class="h-16 w-16 mb-2"/>
+            <p class="font-semibold">JavaScript</p>
+          </div>
+          <div class="skill-card">
+            <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" class="h-16 w-16 mb-2"/>
+            <p class="font-semibold">Python</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="py-20 bg-gray-900 fade-in">
+      <div class="container mx-auto px-6">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">Projects</h2>
+        <p class="text-center text-lg text-gray-400 mb-12">
+          Here are some of the projects I've worked on.
+        </p>
+        <div id="project-gallery" class="grid md:grid-cols-2 gap-8">
+          
+          <!-- Project 1 -->
+          <div class="project-item">
+            <div class="bg-gray-800 rounded-lg overflow-hidden project-card">
+              <img src="https://placehold.co/600x400/111827/4F46E5?text=QR+Scanner" alt="QR Code Scanner Project" class="w-full h-48 object-cover">
+              <div class="p-6">
+                <h3 class="text-xl font-bold mb-2">QR Code Scanner</h3>
+                <p class="text-gray-400 mb-4">
+                  A responsive web application that scans and decodes QR codes in real-time using your device's camera.
+                </p>
+                <a href="#" class="text-indigo-400 hover:underline">View Project →</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-item">
+            <div class="bg-gray-800 rounded-lg overflow-hidden project-card">
+              <img src="https://placehold.co/600x400/111827/4F46E5?text=Tech+Guide" alt="Future Tech Guide Project" class="w-full h-48 object-cover">
+              <div class="p-6">
+                <h3 class="text-xl font-bold mb-2">Future Tech Evolving Guide</h3>
+                <p class="text-gray-400 mb-4">
+                  An interactive guide that provides curated resources about emerging technologies like AI and blockchain.
+                </p>
+                <a href="#" class="text-indigo-400 hover:underline">View Project →</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="py-20 bg-gray-800 fade-in">
+      <div class="container mx-auto px-6">
+        <h2 class="text-3xl md:text-4xl font-bold text-center mb-4">Get In Touch</h2>
+        <p class="text-center text-lg text-gray-400 mb-12">
+          Have a project in mind or just want to say hello? I'd love to hear from you.
+        </p>
+        <div class="max-w-2xl mx-auto">
+          <form id="contact-form" class="space-y-6">
+            <div>
+              <label for="name" class="block text-sm font-medium text-gray-300">Name</label>
+              <input type="text" id="name" name="name" required
+                     class="mt-1 block w-full bg-gray-700 border-gray-600 rounded-md shadow-sm py-3 px-4 text-white focus:ring-indigo-500 focus:border-indigo-500">
+            </div>
+            <div>
+              <label for="email" class="block text-sm font-medium text-gray-300">Email</label>
+              <input type="email" id="email" name="email" required
+                     class="mt-1 block w-full bg-gray-700 border-gray-600 rounded-md shadow-sm py-3 px-4 text-white focus:ring-indigo-500 focus:border-indigo-500">
+            </div>
+            <div>
+              <label for="message" class="block text-sm font-medium text-gray-300">Message</label>
+              <textarea id="message" name="message" rows="4" required
+                        class="mt-1 block w-full bg-gray-700 border-gray-600 rounded-md shadow-sm py-3 px-4 text-white focus:ring-indigo-500 focus:border-indigo-500"></textarea>
+            </div>
+            <div class="text-center">
+              <button type="submit"
+                      class="bg-indigo-600 text-white font-semibold px-8 py-3 rounded-lg hover:bg-indigo-700 transition-all duration-300 transform hover:scale-105">
+                Send Message
+              </button>
+            </div>
+          </form>
+          <div id="form-status" class="mt-6 text-center"></div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="bg-gray-900 py-8">
+    <div class="container mx-auto px-6 text-center text-gray-400">
+      <div class="flex justify-center space-x-6 mb-4">
+        <a href="#" class="hover:text-indigo-400 transition">GitHub</a>
+        <a href="#" class="hover:text-indigo-400 transition">LinkedIn</a>
+        <a href="#" class="hover:text-indigo-400 transition">Twitter</a>
+      </div>
+      <p>&copy; 2025 Gurumani Turaka. All Rights Reserved.</p>
+    </div>
+  </footer>
+
+  <!-- Scripts -->
+  <script src="script.js"></script>
+</body>
+</html>
